@@ -1,0 +1,2 @@
+google-cloud-pubsub==2.44.0
+yfinance==1.8.0
