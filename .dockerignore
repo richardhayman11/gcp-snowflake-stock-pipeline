@@ -1,0 +1,5 @@
+# Exclude local virtual environment, Git history, and documentation from Cloud Build context.
+venv/
+.git/
+__pycache__/
+*.md
