@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw_stream
+    database: STOCK_PIPELINE_DB
+    schema: RAW
+    tables:
+      - name: stock_ticks_raw
+        identifier: STOCK_TICKS_RAW
+        description: "Append-only raw tick JSON events landed from GCS via Snowpipe."
